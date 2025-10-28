@@ -12,3 +12,4 @@ C:\Users\louis\Documents\Code\LeetCode\Easy\205_IsomorphicStrings\205_Isomorphic
 C:\Users\louis\Documents\Code\LeetCode\Easy\205_IsomorphicStrings\205_IsomorphicStrings\obj\Debug\net9.0\205_IsomorphicStrings.pdb
 C:\Users\louis\Documents\Code\LeetCode\Easy\205_IsomorphicStrings\205_IsomorphicStrings\obj\Debug\net9.0\205_IsomorphicStrings.genruntimeconfig.cache
 C:\Users\louis\Documents\Code\LeetCode\Easy\205_IsomorphicStrings\205_IsomorphicStrings\obj\Debug\net9.0\ref\205_IsomorphicStrings.dll
+C:\Users\louis\Documents\Code\LeetCode\Easy\205_IsomorphicStrings\205_IsomorphicStrings\obj\Debug\net9.0\205_IsomorphicStrings.sourcelink.json
