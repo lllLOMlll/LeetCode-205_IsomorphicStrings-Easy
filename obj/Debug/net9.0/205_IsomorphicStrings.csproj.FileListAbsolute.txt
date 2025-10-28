@@ -1,0 +1,14 @@
+C:\Users\louis\Documents\Code\LeetCode\Easy\205_IsomorphicStrings\205_IsomorphicStrings\obj\Debug\net9.0\205_IsomorphicStrings.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\louis\Documents\Code\LeetCode\Easy\205_IsomorphicStrings\205_IsomorphicStrings\obj\Debug\net9.0\205_IsomorphicStrings.AssemblyInfoInputs.cache
+C:\Users\louis\Documents\Code\LeetCode\Easy\205_IsomorphicStrings\205_IsomorphicStrings\obj\Debug\net9.0\205_IsomorphicStrings.AssemblyInfo.cs
+C:\Users\louis\Documents\Code\LeetCode\Easy\205_IsomorphicStrings\205_IsomorphicStrings\obj\Debug\net9.0\205_IsomorphicStrings.csproj.CoreCompileInputs.cache
+C:\Users\louis\Documents\Code\LeetCode\Easy\205_IsomorphicStrings\205_IsomorphicStrings\bin\Debug\net9.0\205_IsomorphicStrings.exe
+C:\Users\louis\Documents\Code\LeetCode\Easy\205_IsomorphicStrings\205_IsomorphicStrings\bin\Debug\net9.0\205_IsomorphicStrings.deps.json
+C:\Users\louis\Documents\Code\LeetCode\Easy\205_IsomorphicStrings\205_IsomorphicStrings\bin\Debug\net9.0\205_IsomorphicStrings.runtimeconfig.json
+C:\Users\louis\Documents\Code\LeetCode\Easy\205_IsomorphicStrings\205_IsomorphicStrings\bin\Debug\net9.0\205_IsomorphicStrings.dll
+C:\Users\louis\Documents\Code\LeetCode\Easy\205_IsomorphicStrings\205_IsomorphicStrings\bin\Debug\net9.0\205_IsomorphicStrings.pdb
+C:\Users\louis\Documents\Code\LeetCode\Easy\205_IsomorphicStrings\205_IsomorphicStrings\obj\Debug\net9.0\205_IsomorphicStrings.dll
+C:\Users\louis\Documents\Code\LeetCode\Easy\205_IsomorphicStrings\205_IsomorphicStrings\obj\Debug\net9.0\refint\205_IsomorphicStrings.dll
+C:\Users\louis\Documents\Code\LeetCode\Easy\205_IsomorphicStrings\205_IsomorphicStrings\obj\Debug\net9.0\205_IsomorphicStrings.pdb
+C:\Users\louis\Documents\Code\LeetCode\Easy\205_IsomorphicStrings\205_IsomorphicStrings\obj\Debug\net9.0\205_IsomorphicStrings.genruntimeconfig.cache
+C:\Users\louis\Documents\Code\LeetCode\Easy\205_IsomorphicStrings\205_IsomorphicStrings\obj\Debug\net9.0\ref\205_IsomorphicStrings.dll
