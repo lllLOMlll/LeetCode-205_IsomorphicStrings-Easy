@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("205_IsomorphicStrings")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c78d4f879d2e47d1c1c2824e876a985a926374ae")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6d74ed9998e89a5fcb263ca80f81246882914670")]
 [assembly: System.Reflection.AssemblyProductAttribute("205_IsomorphicStrings")]
 [assembly: System.Reflection.AssemblyTitleAttribute("205_IsomorphicStrings")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
